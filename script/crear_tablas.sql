@@ -38,4 +38,4 @@ CREATE TABLE order_items (
     quantity    INT NOT NULL CHECK (quantity > 0),
     unit_price  DECIMAL(10,2) NOT NULL
 );
-
+ALTER TABLE orders ADD COLUMN comentarios VARCHAR(255);
